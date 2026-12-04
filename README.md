@@ -1,5 +1,4 @@
 # sistema_nota_estudante
-##Descrição
 Um Sistema de cálculo de médias dos estudantes elaborado no JavaScript e identificar a situação de aprovação ou reprovação.
 ## Funcionalidades
 - Cadastro de pelo menos três estudantes.
