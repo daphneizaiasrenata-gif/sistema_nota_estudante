@@ -1,27 +1,10 @@
 # sistema_nota_estudante
 Um Sistema de cálculo de médias dos estudantes elaborado no JavaScript e identificar a situação de aprovação ou reprovação.
-## Funcionalidades
-- Cadastro de pelo menos três estudantes.
-- Organização dos dados em array de objetos.
-- Cálculo automático das médias.
-- Verificação de aprovação ou reprovação.
-- Validação das notas.
-- Exibição dos resultados no console.
 
-## Tecnologias utilizadas
-- JavaScript
-- GitHub
+Commit 1 - Inicial
+Adiciona estrutura inicial do sistema de médias
+Criação do arquivo index.js com array de objetos, função de cálculo e estruturas condicionais.
 
-## Critério de aprovação
-- Média maior ou igual a 7: Aprovado.
-- Média inferior a 7: Reprovado.
-
-## Como executar
-1. Baixe o arquivo index.js.
-2. Abra o projeto em um editor de código.
-3. Execute com Node.js utilizando:
-
-node index.js
-
-## Autor
-Nome do estudante
+Commit 2 - Atualização
+Adiciona validação das notas e documentação README
+Inclusão do tratamento de dados inválidos e documentação de funcionamento.
